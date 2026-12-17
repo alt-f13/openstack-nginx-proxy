@@ -32,7 +32,7 @@ services:
     volumes:
       - /docker/nginx/certs/:/etc/nginx/certs
     environment:
-      VIRTUAL_HOST: os.peerobyte.com
+      VIRTUAL_HOST: openstack.example.com
       VIRTUAL_PORT: 443
       VIRTUAL_PROTO: https
-      LETSENCRYPT_HOST: os.peerobyte.com
+      LETSENCRYPT_HOST: openstack.example.com
